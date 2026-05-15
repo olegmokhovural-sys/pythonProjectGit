@@ -1,0 +1,2 @@
+# pythonProjectGit
+Тренировочный репо
